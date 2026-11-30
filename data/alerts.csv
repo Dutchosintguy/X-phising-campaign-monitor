@@ -1968,3 +1968,34 @@ time,type,details,link
 2026-11-27 08:55,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
 2026-11-27 08:55,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
 2026-11-27 08:56,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-11-30 08:48,warning,New victim warning: @Nal_uh (28 Nov) says @tomhollsnds impersonated OpenAI and sent a Calendly link requesting full X permissions; account suspended,https://x.com/Nal_uh/status/2126477374955110879
+2026-11-30 08:48,new_operator,"@tomhollsnds (OpenAI impersonation, reported by third party, suspended) added; not verified by us",https://x.com/tomhollsnds
+2026-11-30 08:48,activity,@KylieUncovered burst of 14 lures 29 Nov 06:40-09:58Z with new 'collaboration' wording; @Conviasa 4 lures 28 Nov; @whorane 1 lure 30 Nov,https://x.com/KylieUncovered
+2026-11-30 08:48,profile,@Conviasa followers: 1855 → 1854,https://x.com/Conviasa
+2026-11-30 08:48,profile,@Conviasa following: 213 → 0,https://x.com/Conviasa
+2026-11-30 08:48,profile,@Conviasa tweets: 1842 → 1846,https://x.com/Conviasa
+2026-11-30 08:48,profile,@SeoSamantha following: 2793 → 2794,https://x.com/SeoSamantha
+2026-11-30 08:48,profile,@KylieUncovered tweets: 1159 → 1172,https://x.com/KylieUncovered
+2026-11-30 08:48,profile,@Jaydayritt followers: 130 → 127,https://x.com/Jaydayritt
+2026-11-30 08:48,profile,@DobosDorina4 followers: 1109 → 1105,https://x.com/DobosDorina4
+2026-11-30 08:48,profile,@DobosDorina4 tweets: 732 → 731,https://x.com/DobosDorina4
+2026-11-30 08:48,profile,@filipe_eh followers: 1722 → 1725,https://x.com/filipe_eh
+2026-11-30 08:48,profile,@erikaidas followers: 4290 → 4288,https://x.com/erikaidas
+2026-11-30 08:48,profile,@whorane followers: 1551 → 1547,https://x.com/whorane
+2026-11-30 08:48,profile,@whorane following: 1162 → 1164,https://x.com/whorane
+2026-11-30 08:48,profile,@whorane tweets: 21100 → 21101,https://x.com/whorane
+2026-11-30 08:48,profile,@viewsroomshow followers: 47877 → 47836,https://x.com/viewsroomshow
+2026-11-30 08:54,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-11-30 08:54,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-11-30 08:54,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-11-30 08:54,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-11-30 08:54,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-11-30 08:54,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-11-30 08:54,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-11-30 08:55,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-11-30 08:55,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-11-30 08:55,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-11-30 08:55,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-11-30 08:55,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-11-30 08:55,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-11-30 08:55,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
