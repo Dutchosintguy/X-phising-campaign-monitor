@@ -1999,3 +1999,35 @@ time,type,details,link
 2026-11-30 08:55,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
 2026-11-30 08:55,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
 2026-11-30 08:55,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-12-02 08:50,status,"@Conviasa SUSPENDED on X lookup 2 Dec 2026 (main Bloomberg-persona operator, last lures 28 Nov); confirmed operator",https://x.com/Conviasa
+2026-12-02 08:50,status,"@whorane SUSPENDED on X lookup 2 Dec 2026 (fake Reuters correspondent, last lure 30 Nov)",https://x.com/whorane
+2026-12-02 08:50,profile,@Conviasa status: active → suspended,https://x.com/Conviasa
+2026-12-02 08:50,profile,@KylieUncovered followers: 1359 → 1358,https://x.com/KylieUncovered
+2026-12-02 08:50,profile,@Jaydayritt followers: 127 → 126,https://x.com/Jaydayritt
+2026-12-02 08:50,profile,@Jaydayritt following: 731 → 732,https://x.com/Jaydayritt
+2026-12-02 08:50,profile,@punk8739 followers: 26321 → 26350,https://x.com/punk8739
+2026-12-02 08:50,profile,@punk8739 following: 396 → 21,https://x.com/punk8739
+2026-12-02 08:50,profile,@punk8739 tweets: 3090 → 3157,https://x.com/punk8739
+2026-12-02 08:50,profile,@nam_isay followers: 1693 → 1692,https://x.com/nam_isay
+2026-12-02 08:50,profile,@nam_isay following: 2768 → 2766,https://x.com/nam_isay
+2026-12-02 08:50,profile,@DobosDorina4 followers: 1105 → 1100,https://x.com/DobosDorina4
+2026-12-02 08:50,profile,@filipe_eh following: 1016 → 1017,https://x.com/filipe_eh
+2026-12-02 08:50,profile,@erikaidas following: 1777 → 1776,https://x.com/erikaidas
+2026-12-02 08:50,profile,@whorane status: active (suspected) → suspended,https://x.com/whorane
+2026-12-02 08:50,profile,@viewsroomshow display_name: The Viewsroom Show → Viewsroom,https://x.com/viewsroomshow
+2026-12-02 08:50,profile,"@viewsroomshow bio: News without the noise. 10-minute briefings + Top 20 Daily News, every day 🎧 300K+ monthly listeners. Start here ↓ → News without the noise. 10-m",https://x.com/viewsroomshow
+2026-12-02 08:50,profile,@viewsroomshow followers: 47836 → 47788,https://x.com/viewsroomshow
+2026-12-02 08:54,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-02 08:54,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-12-02 08:54,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-12-02 08:54,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-12-02 08:54,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-12-02 08:54,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-12-02 08:54,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-12-02 08:55,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-12-02 08:55,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-12-02 08:55,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-12-02 08:55,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-02 08:55,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-12-02 08:55,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-12-02 08:55,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
