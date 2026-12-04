@@ -209,3 +209,5 @@ cert,*.openaiteams.com,openaiteams.com,2026-11-18,issuer=Let's Encrypt id=184676
 cert,openaiteams.com,openaiteams.com,2026-11-18,issuer=Let's Encrypt id=18467640852,certspotter,2026-11-23 08:50
 cert,*.openaiteams.com,openaiteams.com,2026-11-18,issuer=Google Trust Services id=18469179116,certspotter,2026-11-23 08:50
 cert,openaiteams.com,openaiteams.com,2026-11-18,issuer=Google Trust Services id=18469179116,certspotter,2026-11-23 08:50
+cert,*.xredirecting.com,xredirecting.com,2026-11-23,issuer=Google Trust Services id=18572446384,certspotter,2026-12-04 08:53
+cert,xredirecting.com,xredirecting.com,2026-11-23,issuer=Google Trust Services id=18572446384,certspotter,2026-12-04 08:53

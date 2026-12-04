@@ -2031,3 +2031,23 @@ time,type,details,link
 2026-12-02 08:55,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
 2026-12-02 08:55,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
 2026-12-02 08:55,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-12-04 08:53,activity,"@Jaydayritt returned after ~13 quiet days (last lure 20 Nov): 5 ""just sent you a DM"" lures 3 Dec 15:04-15:28Z (@jamesm @FonsMans @DannPetty @mds+4 @CharlesPattson); confirmed operator, below 10-lure spike",https://x.com/Jaydayritt
+2026-12-04 08:53,activity,"@viewsroomshow (suspected fake Viewsroom page) resumed posting 3 Dec 21:54-21:59Z: 5 news-clip posts (Nvidia/Jensen Huang) each with ""Read more on Viewsroom"" linking viewsroom.org; tweets 235->239, following 3->5, 47.7k followers",https://x.com/viewsroomshow
+2026-12-04 08:53,profile,@SeoSamantha followers: 2200 → 2201,https://x.com/SeoSamantha
+2026-12-04 08:53,profile,@Jaydayritt following: 732 → 691,https://x.com/Jaydayritt
+2026-12-04 08:53,profile,@Jaydayritt tweets: 45 → 50,https://x.com/Jaydayritt
+2026-12-04 08:53,profile,@DobosDorina4 tweets: 731 → 733,https://x.com/DobosDorina4
+2026-12-04 08:53,profile,@erikaidas followers: 4288 → 4290,https://x.com/erikaidas
+2026-12-04 08:53,profile,@erikaidas following: 1776 → 1777,https://x.com/erikaidas
+2026-12-04 08:53,profile,@viewsroomshow followers: 47788 → 47757,https://x.com/viewsroomshow
+2026-12-04 08:53,profile,@viewsroomshow following: 3 → 5,https://x.com/viewsroomshow
+2026-12-04 08:53,profile,@viewsroomshow tweets: 235 → 239,https://x.com/viewsroomshow
+2026-12-04 08:53,infra,New cert: *.xredirecting.com (issuer=Google Trust Services id=18572446384),https://crt.sh/?q=xredirecting.com
+2026-12-04 08:53,infra,New cert: xredirecting.com (issuer=Google Trust Services id=18572446384),https://crt.sh/?q=xredirecting.com
+2026-12-04 08:58,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-12-04 08:58,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-04 08:58,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-12-04 08:58,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-12-04 08:58,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-12-04 08:58,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-12-04 08:58,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
