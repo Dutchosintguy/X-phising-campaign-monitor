@@ -2086,3 +2086,45 @@ time,type,details,link
 2026-12-07 09:01,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
 2026-12-07 09:01,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
 2026-12-07 09:01,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-09 08:55,status,"NEW SUSPENSION: @viewsroomshow (suspected fake Reuters Viewsroom page tied to viewsroom.org; named fake by @EleanorTerrett 18 Nov) returns ""User has been suspended"" on lookup 9 Dec (was active 7 Dec; last posts 3 Dec news clips linking viewsroom.org)",https://x.com/viewsroomshow
+2026-12-09 08:55,profile,"@nam_isay and @filipe_eh now verified=false (lost blue check), detected 9 Dec; both still active otherwise",https://x.com/nam_isay
+2026-12-09 08:55,profile,@SeoSamantha followers: 2199 → 2200,https://x.com/SeoSamantha
+2026-12-09 08:55,profile,@Jaydayritt following: 691 → 692,https://x.com/Jaydayritt
+2026-12-09 08:55,profile,@punk8739 followers: 26350 → 26380,https://x.com/punk8739
+2026-12-09 08:55,profile,@punk8739 following: 21 → 415,https://x.com/punk8739
+2026-12-09 08:55,profile,@nam_isay followers: 1693 → 1692,https://x.com/nam_isay
+2026-12-09 08:55,profile,@nam_isay following: 2766 → 2765,https://x.com/nam_isay
+2026-12-09 08:55,profile,@DobosDorina4 followers: 1100 → 1090,https://x.com/DobosDorina4
+2026-12-09 08:55,profile,@DobosDorina4 tweets: 735 → 736,https://x.com/DobosDorina4
+2026-12-09 08:55,profile,@filipe_eh followers: 1724 → 1723,https://x.com/filipe_eh
+2026-12-09 08:55,profile,@erikaidas followers: 4289 → 4288,https://x.com/erikaidas
+2026-12-09 08:55,profile,@viewsroomshow status: active (suspected) → suspended,https://x.com/viewsroomshow
+2026-12-11 08:48,profile,@SeoSamantha followers: 2200 → 2201,https://x.com/SeoSamantha
+2026-12-11 08:48,profile,@KylieUncovered followers: 1358 → 1356,https://x.com/KylieUncovered
+2026-12-11 08:48,profile,@KylieUncovered following: 1228 → 1227,https://x.com/KylieUncovered
+2026-12-11 08:48,profile,@Jaydayritt status: active (no lure since 2026-09-30) → suspended,https://x.com/Jaydayritt
+2026-12-11 08:48,profile,@punk8739 followers: 26380 → 26371,https://x.com/punk8739
+2026-12-11 08:48,profile,@punk8739 following: 415 → 383,https://x.com/punk8739
+2026-12-11 08:48,profile,@punk8739 tweets: 3157 → 3156,https://x.com/punk8739
+2026-12-11 08:48,profile,@nam_isay followers: 1692 → 1690,https://x.com/nam_isay
+2026-12-11 08:48,profile,@DobosDorina4 followers: 1090 → 1087,https://x.com/DobosDorina4
+2026-12-11 08:48,profile,@DobosDorina4 tweets: 736 → 739,https://x.com/DobosDorina4
+2026-12-11 08:48,profile,@filipe_eh followers: 1723 → 1724,https://x.com/filipe_eh
+2026-12-11 08:48,profile,@erikaidas followers: 4288 → 4291,https://x.com/erikaidas
+2026-12-11 08:48,status,NEW SUSPENSION: @Jaydayritt (fake WIRED/Bloomberg/Reuters persona; last lures 3 Dec) returns 'User has been suspended' on lookup 11 Dec (was active 9 Dec),https://x.com/Jaydayritt
+2026-12-11 08:48,warning,"New public warning (adjacent, not X-operator): Press Gazette/DCN 9 Dec - freelance journalist Jillian Godsil's LinkedIn hijacked, AI avatar + fake Calendly in her name; victim Simon Dyer joined silent video call. Not linked to known X operators",https://pressgazette.co.uk/news/criminals-impersonated-journalist-with-video-avatar-after-hacking-linkedin-account/
+2026-12-11 08:48,infra,New dns: eventsportal.com (A=166.117.53.61 99.83.224.181 NS=ns1.afternic.com. ns2.afternic.com.),https://crt.sh/?q=eventsportal.com
+2026-12-11 08:49,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-11 08:49,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-12-11 08:49,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-12-11 08:49,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-12-11 08:49,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-12-11 08:49,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-12-11 08:49,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-12-11 08:50,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-12-11 08:50,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-12-11 08:50,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-12-11 08:50,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-11 08:50,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-12-11 08:50,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-12-11 08:50,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login

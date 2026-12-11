@@ -216,3 +216,4 @@ cert,cal-api.com,cal-api.com,2026-12-06,issuer=Let's Encrypt id=18844698980,cert
 cert,*.cal-api.com,cal-api.com,2026-12-06,issuer=Let's Encrypt id=18844861740,certspotter,2026-12-07 08:53
 cert,cal-api.com,cal-api.com,2026-12-06,issuer=Let's Encrypt id=18844861740,certspotter,2026-12-07 08:53
 ct_stream,pay.eventportal.in,eventportal.in,2026-12-05,CertPatrol live CT match,certpatrol,2026-12-05 20:34
+dns,eventsportal.com,eventsportal.com,2026-12-11,A=166.117.53.61 99.83.224.181 NS=ns1.afternic.com. ns2.afternic.com.,dns.google DoH,2026-12-11 08:48
