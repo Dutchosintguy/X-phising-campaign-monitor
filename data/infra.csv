@@ -217,3 +217,13 @@ cert,*.cal-api.com,cal-api.com,2026-12-06,issuer=Let's Encrypt id=18844861740,ce
 cert,cal-api.com,cal-api.com,2026-12-06,issuer=Let's Encrypt id=18844861740,certspotter,2026-12-07 08:53
 ct_stream,pay.eventportal.in,eventportal.in,2026-12-05,CertPatrol live CT match,certpatrol,2026-12-05 20:34
 dns,eventsportal.com,eventsportal.com,2026-12-11,A=166.117.53.61 99.83.224.181 NS=ns1.afternic.com. ns2.afternic.com.,dns.google DoH,2026-12-11 08:48
+dns,0xblockwire.xyz,0xblockwire.xyz,2026-12-11,A=104.21.33.236 172.67.151.173 NS=damien.ns.cloudflare.com. jewel.ns.cloudflare.com.,dns.google DoH,2026-12-11 12:01
+dns,0xbeaconlayer.com,0xbeaconlayer.com,2026-12-11,A=104.21.27.90 172.67.169.23 NS=athena.ns.cloudflare.com. nero.ns.cloudflare.com.,dns.google DoH,2026-12-11 12:01
+dns,streamyard.host09us.com,streamyard.host09us.com,2026-12-11,A=NXDOMAIN/none NS=-,dns.google DoH,2026-12-11 12:01
+dns,stillearlypod.com,stillearlypod.com,2026-12-11,A=192.64.119.52 NS=dns1.registrar-servers.com. dns2.registrar-servers.com.,dns.google DoH,2026-12-11 12:01
+dns,streamyard.here,streamyard.here,2026-12-11,A=NXDOMAIN/none NS=-,dns.google DoH,2026-12-11 12:01
+cert,*.huddle01.site,huddle01.site,2026-12-09,issuer=Let's Encrypt id=18906750429,certspotter,2026-12-11 12:01
+cert,huddle01.site,huddle01.site,2026-12-09,issuer=Let's Encrypt id=18906750429,certspotter,2026-12-11 12:01
+cert,*.huddle01.site,huddle01.site,2026-12-09,issuer=Google Trust Services id=18906776499,certspotter,2026-12-11 12:01
+cert,huddle01.site,huddle01.site,2026-12-09,issuer=Google Trust Services id=18906776499,certspotter,2026-12-11 12:01
+dns,huddle01.site,huddle01.site,2026-12-11,A=104.21.41.242 172.67.196.243 NS=kira.ns.cloudflare.com. vick.ns.cloudflare.com.,dns.google DoH,2026-12-11 12:01

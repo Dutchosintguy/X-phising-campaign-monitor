@@ -2137,3 +2137,24 @@ time,type,details,link
 2026-12-11 09:10,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
 2026-12-11 09:10,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
 2026-12-11 09:10,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-12-11 12:01,infra,New dns: 0xblockwire.xyz (A=104.21.33.236 172.67.151.173 NS=damien.ns.cloudflare.com. jewel.ns.cloudflare.),https://crt.sh/?q=0xblockwire.xyz
+2026-12-11 12:01,infra,New dns: 0xbeaconlayer.com (A=104.21.27.90 172.67.169.23 NS=athena.ns.cloudflare.com. nero.ns.cloudflare.com),https://crt.sh/?q=0xbeaconlayer.com
+2026-12-11 12:01,infra,New dns: streamyard.host09us.com (A=NXDOMAIN/none NS=-),https://crt.sh/?q=streamyard.host09us.com
+2026-12-11 12:01,infra,New dns: stillearlypod.com (A=192.64.119.52 NS=dns1.registrar-servers.com. dns2.registrar-servers.com.),https://crt.sh/?q=stillearlypod.com
+2026-12-11 12:01,infra,New dns: streamyard.here (A=NXDOMAIN/none NS=-),https://crt.sh/?q=streamyard.here
+2026-12-11 12:01,infra,New cert: *.huddle01.site (issuer=Let's Encrypt id=18906750429),https://crt.sh/?q=huddle01.site
+2026-12-11 12:01,infra,New cert: huddle01.site (issuer=Let's Encrypt id=18906750429),https://crt.sh/?q=huddle01.site
+2026-12-11 12:01,infra,New cert: *.huddle01.site (issuer=Google Trust Services id=18906776499),https://crt.sh/?q=huddle01.site
+2026-12-11 12:01,infra,New cert: huddle01.site (issuer=Google Trust Services id=18906776499),https://crt.sh/?q=huddle01.site
+2026-12-11 12:01,infra,New dns: huddle01.site (A=104.21.41.242 172.67.196.243 NS=kira.ns.cloudflare.com. vick.ns.cloudflare.com),https://crt.sh/?q=huddle01.site
+2026-12-11 12:20,new_operator,NEW CLUSTER (Nico-approved manual add): Blockwire podcast-malware ring (same ring as tracked @punk9962) - confirmed @0xBlockwire @kenzi_morikawa @punk4713 @kian_hl @Punk7276 @punk9987; likely @riku_takamura @diksha_nanduri @sachi_morikawa. Fake podcast invite -> Calendly -> fake StreamYard -> stealer. Accounts look bought/hijacked; original holders may be takeover victims. Not the journalist flow.,https://mastrlabs.com/knowledge/research/blocklayerpod-and-beaconlayerpod-the-phishing-network/
+2026-12-11 12:20,new_operator,NEW CLUSTER (Nico-approved manual add): StillEarly fake podcast (sibling of Blockwire) - confirmed @stillearlypod @tripleboccaccio @IOHKMedia @Crypt0_Andrew. Impersonates the real Still Early YouTube show; real hosts Peter Suhm and Niklas Stephenson are NOT suspects.,https://x.com/stillearlypod/status/2128759495157231625
+2026-12-11 12:20,warning,"10 new victim warnings logged (@MintropolisX @KhonsaReza @GTA6_guy @DellaGrazie @0xAskar @JoePro @piselliii @valerioshi @kirkdesoto @cipherx1llc) - all victims/warning posters, NOT suspects.",https://x.com/KhonsaReza/status/2130254932242465243
+2026-12-11 12:20,infra,"New watched domains: 0xblockwire.xyz (Cloudflare), 0xbeaconlayer.com (Cloudflare), stillearlypod.com (Namecheap DNS, A=192.64.119.52), huddle01.site (Cloudflare; certs 9 Dec), streamyard.host09us.com + streamyard.here (NXDOMAIN). CT pattern extended; watcher restarted. Standing queries Q1b + Q4d added.",https://crt.sh/?q=huddle01.site
+2026-12-11 12:07,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-12-11 12:07,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-12-11 12:07,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-12-11 12:07,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-11 12:07,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-12-11 12:07,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-12-11 12:07,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
