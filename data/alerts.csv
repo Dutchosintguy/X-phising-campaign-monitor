@@ -2128,3 +2128,12 @@ time,type,details,link
 2026-12-11 08:50,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
 2026-12-11 08:50,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
 2026-12-11 08:50,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-12-11 09:10,new_operator,"@viewsroomcast (fake Reuters Viewsroom / ""Jonathan Guilford"" persona, reported by victim @nikitabier via screenshots: Telegram podcast pitch offering X DM from @viewsroomcast; joined Aug 2024 Korea, based Honduras, 3 username changes, Indonesia App Store) added; suspected, suspended on lookup; not verified by us. Manual update requested by Nico",https://x.com/viewsroomcast
+2026-12-11 09:10,warning,"New public victim warning: @nikitabier (11 Dec 05:17Z) posted screenshots of a Telegram podcast pitch from ""Jonathan Guilford | Reuters"" pointing to @viewsroomcast on X; @nikitabier is a victim, not a suspect. Manual update requested by Nico",https://x.com/nikitabier/status/2131256963979935931
+2026-12-11 09:10,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-12-11 09:10,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-11 09:10,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-12-11 09:10,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-12-11 09:10,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-12-11 09:10,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-12-11 09:10,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
