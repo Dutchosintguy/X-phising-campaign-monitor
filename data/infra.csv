@@ -227,3 +227,6 @@ cert,huddle01.site,huddle01.site,2026-12-09,issuer=Let's Encrypt id=18906750429,
 cert,*.huddle01.site,huddle01.site,2026-12-09,issuer=Google Trust Services id=18906776499,certspotter,2026-12-11 12:01
 cert,huddle01.site,huddle01.site,2026-12-09,issuer=Google Trust Services id=18906776499,certspotter,2026-12-11 12:01
 dns,huddle01.site,huddle01.site,2026-12-11,A=104.21.41.242 172.67.196.243 NS=kira.ns.cloudflare.com. vick.ns.cloudflare.com.,dns.google DoH,2026-12-11 12:01
+cert,*.viewsroom.org,viewsroom.org,2026-12-09,issuer=Let's Encrypt id=18921141764,certspotter,2026-12-14 08:50
+cert,viewsroom.org,viewsroom.org,2026-12-09,issuer=Let's Encrypt id=18921141764,certspotter,2026-12-14 08:50
+ct_stream,ar8.tbieventsportal.org,tbieventsportal.org,2026-12-14,CertPatrol live CT match,certpatrol,2026-12-14 08:30

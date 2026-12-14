@@ -2158,3 +2158,34 @@ time,type,details,link
 2026-12-11 12:07,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
 2026-12-11 12:07,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
 2026-12-11 12:07,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-12-14 08:50,warning,"3 new public victim warnings for the StillEarly podcast-malware cluster: @Altcoinist (11 Dec, drained holder; names tripleboccaccio/stillearlypod/GenzioCo/Crypt0_Andrew/0xlingchain), @JeetuRajpoot16 (12 Dec victim), @BullDuck roundup (12 Dec; also relays @HeyResearch, @r00k0x victims). Posters are victims, not suspects.",https://x.com/Altcoinist/status/2131436778661810482
+2026-12-14 08:50,profile,@SeoSamantha followers: 2201 → 2200,https://x.com/SeoSamantha
+2026-12-14 08:50,profile,@nam_isay followers: 1690 → 1687,https://x.com/nam_isay
+2026-12-14 08:50,profile,@nam_isay following: 2765 → 2762,https://x.com/nam_isay
+2026-12-14 08:50,profile,@DobosDorina4 followers: 1087 → 1088,https://x.com/DobosDorina4
+2026-12-14 08:50,profile,@DobosDorina4 tweets: 739 → 740,https://x.com/DobosDorina4
+2026-12-14 08:50,profile,@erikaidas followers: 4291 → 4293,https://x.com/erikaidas
+2026-12-14 08:50,profile,@erikaidas following: 1777 → 1778,https://x.com/erikaidas
+2026-12-14 08:50,infra,New cert: *.viewsroom.org (issuer=Let's Encrypt id=18921141764),https://crt.sh/?q=viewsroom.org
+2026-12-14 08:50,infra,New cert: viewsroom.org (issuer=Let's Encrypt id=18921141764),https://crt.sh/?q=viewsroom.org
+2026-12-14 08:53,infra,Twitta page gone/changed on xredirecting.com: HTTP 530 title=,https://xredirecting.com/login
+2026-12-14 08:53,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-14 08:53,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-12-14 08:53,infra,Twitta page gone/changed on cal-api.com: HTTP 530 title=,https://cal-api.com/login
+2026-12-14 08:53,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-12-14 08:53,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-12-14 08:53,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-12-14 08:53,infra,Twitta page gone/changed on cal-apis.com: HTTP 530 title=,https://cal-apis.com/login
+2026-12-14 08:53,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-12-14 08:53,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-12-14 08:53,infra,CT watcher: new certificate for ar8.tbieventsportal.org,https://crt.sh/?q=ar8.tbieventsportal.org
+2026-12-14 08:54,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-12-14 08:54,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-12-14 08:54,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-12-14 08:54,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-12-14 08:54,infra,Twitta page gone/changed on xredirecting.com: HTTP 530 title=,https://xredirecting.com/login
+2026-12-14 08:54,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-12-14 08:54,infra,Twitta page gone/changed on cal-apis.com: HTTP 530 title=,https://cal-apis.com/login
+2026-12-14 08:54,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-12-14 08:54,infra,Twitta page gone/changed on cal-api.com: HTTP 530 title=,https://cal-api.com/login
+2026-12-14 08:54,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
