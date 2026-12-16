@@ -2189,3 +2189,54 @@ time,type,details,link
 2026-12-14 08:54,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
 2026-12-14 08:54,infra,Twitta page gone/changed on cal-api.com: HTTP 530 title=,https://cal-api.com/login
 2026-12-14 08:54,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-16 08:58,infra,New cert: *.anthropicpartners.net (issuer=Let's Encrypt id=19038857201),https://crt.sh/?q=anthropicpartners.net
+2026-12-16 08:58,infra,New cert: anthropicpartners.net (issuer=Let's Encrypt id=19038857201),https://crt.sh/?q=anthropicpartners.net
+2026-12-16 09:00,profile,@punk8739 followers: 26371 → 26370,https://x.com/punk8739
+2026-12-16 09:00,profile,@punk8739 following: 383 → 25,https://x.com/punk8739
+2026-12-16 09:00,profile,@punk8739 tweets: 3156 → 3157,https://x.com/punk8739
+2026-12-16 09:00,profile,@nam_isay following: 2762 → 2763,https://x.com/nam_isay
+2026-12-16 09:00,profile,@filipe_eh followers: 1724 → 1723,https://x.com/filipe_eh
+2026-12-16 09:00,profile,@erikaidas followers: 4293 → 4292,https://x.com/erikaidas
+2026-12-16 09:00,profile,@0xBlockwire followers: 111051 → 111036,https://x.com/0xBlockwire
+2026-12-16 09:00,profile,@0xBlockwire following: 420 → 45,https://x.com/0xBlockwire
+2026-12-16 09:00,profile,@0xBlockwire tweets: 466962 → 466848,https://x.com/0xBlockwire
+2026-12-16 09:00,profile,@kenzi_morikawa followers: 20439 → 20446,https://x.com/kenzi_morikawa
+2026-12-16 09:00,profile,@kenzi_morikawa following: 410 → 23,https://x.com/kenzi_morikawa
+2026-12-16 09:00,profile,@kenzi_morikawa tweets: 62667 → 62669,https://x.com/kenzi_morikawa
+2026-12-16 09:00,profile,@punk4713 followers: 27055 → 27057,https://x.com/punk4713
+2026-12-16 09:00,profile,@punk4713 following: 414 → 26,https://x.com/punk4713
+2026-12-16 09:00,profile,@kian_hl followers: 21246 → 21244,https://x.com/kian_hl
+2026-12-16 09:00,profile,@kian_hl following: 417 → 27,https://x.com/kian_hl
+2026-12-16 09:00,profile,@kian_hl tweets: 4005 → 4003,https://x.com/kian_hl
+2026-12-16 09:00,profile,@Punk7276 followers: 29660 → 29659,https://x.com/Punk7276
+2026-12-16 09:00,profile,@Punk7276 following: 408 → 24,https://x.com/Punk7276
+2026-12-16 09:00,profile,@Punk7276 tweets: 33244 → 33242,https://x.com/Punk7276
+2026-12-16 09:00,profile,@punk9987 followers: 22724 → 22729,https://x.com/punk9987
+2026-12-16 09:00,profile,@punk9987 following: 419 → 34,https://x.com/punk9987
+2026-12-16 09:00,profile,@riku_takamura followers: 28804 → 28806,https://x.com/riku_takamura
+2026-12-16 09:00,profile,@riku_takamura following: 418 → 32,https://x.com/riku_takamura
+2026-12-16 09:00,profile,@diksha_nanduri followers: 27194 → 27187,https://x.com/diksha_nanduri
+2026-12-16 09:00,profile,@diksha_nanduri following: 403 → 17,https://x.com/diksha_nanduri
+2026-12-16 09:00,profile,@diksha_nanduri tweets: 9176 → 9179,https://x.com/diksha_nanduri
+2026-12-16 09:00,profile,@sachi_morikawa followers: 71971 → 71968,https://x.com/sachi_morikawa
+2026-12-16 09:00,profile,@sachi_morikawa following: 407 → 22,https://x.com/sachi_morikawa
+2026-12-16 09:00,profile,@sachi_morikawa tweets: 2594 → 2598,https://x.com/sachi_morikawa
+2026-12-16 09:00,profile,@stillearlypod followers: 44548 → 44639,https://x.com/stillearlypod
+2026-12-16 09:00,profile,@stillearlypod following: 3447 → 3699,https://x.com/stillearlypod
+2026-12-16 09:00,profile,@tripleboccaccio followers: 19660 → 19698,https://x.com/tripleboccaccio
+2026-12-16 09:00,profile,@tripleboccaccio following: 4346 → 4446,https://x.com/tripleboccaccio
+2026-12-16 09:00,profile,@tripleboccaccio tweets: 5304 → 5300,https://x.com/tripleboccaccio
+2026-12-16 09:00,profile,@IOHKMedia followers: 31943 → 31901,https://x.com/IOHKMedia
+2026-12-16 09:00,profile,@IOHKMedia following: 2781 → 2626,https://x.com/IOHKMedia
+2026-12-16 09:00,profile,@IOHKMedia tweets: 1390 → 1388,https://x.com/IOHKMedia
+2026-12-16 09:00,profile,@Crypt0_Andrew followers: 3401 → 3378,https://x.com/Crypt0_Andrew
+2026-12-16 09:00,profile,@Crypt0_Andrew following: 3496 → 3451,https://x.com/Crypt0_Andrew
+2026-12-16 09:00,profile,@Crypt0_Andrew tweets: 17425 → 17429,https://x.com/Crypt0_Andrew
+2026-12-16 09:00,profile,"Blockwire ring (incl. @punk9962) following dropped in lockstep since 14 Dec: @punk9962 411->25, @0xBlockwire 420->45, @kenzi_morikawa 410->23, @punk4713 414->26, @kian_hl 417->27, @Punk7276 408->24, @punk9987 419->34, @riku_takamura 418->32, @diksha_nanduri 403->17, @sachi_morikawa 407->22. No suspension/rename; bios and names unchanged. Logged only.",https://x.com/0xBlockwire
+2026-12-16 09:02,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-12-16 09:02,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-12-16 09:02,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-16 09:02,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-12-16 09:02,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-12-16 09:02,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-12-16 09:02,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login

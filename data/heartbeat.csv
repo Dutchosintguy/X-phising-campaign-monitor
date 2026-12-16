@@ -1,9 +1,9 @@
 component,last_success,last_error,detail
-ct_watcher,2026-12-14 08:53,2026-11-10 11:39,running pid 1606663; 29 raw hits
-calendly_watch,2026-12-14 08:54,2026-10-28 08:31,4 links checked
-infra_watch,2026-12-14 08:52,2026-11-18 13:07,"1428 rows, 2 new, 0 historical backfill"
-x_search,2026-12-14 08:50,2026-10-16 02:26,"18 calls, 0 new lure posts, 3 new warnings"
+ct_watcher,2026-12-16 09:01,2026-11-10 11:39,running pid 1606663; 31 raw hits
+calendly_watch,2026-12-16 09:02,2026-10-28 08:31,4 links checked
+infra_watch,2026-12-16 09:00,2026-11-18 13:07,"1350 rows, 2 new, 0 historical backfill"
+x_search,2026-12-16 09:01,2026-10-16 02:26,"17 calls, 0 new lure posts, 0 new warnings"
 gh_auth,2026-12-11 09:10,,gh auth valid
-build,2026-12-14 08:54,,build started
-publish,2026-12-11 12:07,2026-10-20 00:33,pushed 2026-12-11 12:07 CET
-twitta_watch,2026-12-14 08:54,,urlscan=0/0; new=0; checked=38
+build,2026-12-16 09:02,,build started
+publish,2026-12-14 08:55,2026-10-20 00:33,pushed 2026-12-14 08:54 CET
+twitta_watch,2026-12-16 09:02,,urlscan=0/0; new=0; checked=39
