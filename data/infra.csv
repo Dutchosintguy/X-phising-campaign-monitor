@@ -232,3 +232,4 @@ cert,viewsroom.org,viewsroom.org,2026-12-09,issuer=Let's Encrypt id=18921141764,
 ct_stream,ar8.tbieventsportal.org,tbieventsportal.org,2026-12-14,CertPatrol live CT match,certpatrol,2026-12-14 08:30
 cert,*.anthropicpartners.net,anthropicpartners.net,2026-12-15,issuer=Let's Encrypt id=19038857201,certspotter,2026-12-16 08:58
 cert,anthropicpartners.net,anthropicpartners.net,2026-12-15,issuer=Let's Encrypt id=19038857201,certspotter,2026-12-16 08:58
+ct_stream,preview-feat-popup-buttons-marke-6c4beea5.calendlycms.com,calendlycms.com,2026-12-17,CertPatrol live CT match,certpatrol,2026-12-17 07:28
