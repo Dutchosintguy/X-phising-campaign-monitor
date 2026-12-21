@@ -4,3 +4,4 @@ CalendarBookings,bookings[.]caIendly[.]com (capital-I lookalike; caiendly[.]com)
 Booking Pass,unknown,whitelistportal[.]com callback,"read/write + DMs",2026-08-20,2026-08-20,SafeBrowz,unknown,reported-by-third-party; whitelistportal resolves (DoH 2026-10-13)
 (unnamed),unknown,invitehandler[.]com callback,read/write X,2026-10-07,2026-10-07,"Nosian (citing Alex Greenland, Epi Security)",unknown,reported-by-third-party; resolves (DoH 2026-10-13)
 (unnamed; credential page),n/a,x[.]login-api[.]com credential phishing,credentials,2026-10-09,2026-10-09,@eversinc33 on X (Bloomberg-persona bot),unknown,reported-by-third-party; resolves (DoH 2026-10-13)
+Guest Manage,unknown,unknown (Calendly-lookalike -> X OAuth),broad posting permissions (victim report),2026-12-20,2026-12-20,@RyanFedasiuk 20 Dec; @mrinal 19 Dec (app name not given),unknown,reported-by-third-party; NOT verified by us
