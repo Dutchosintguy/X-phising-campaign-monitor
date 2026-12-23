@@ -2351,3 +2351,67 @@ time,type,details,link
 2026-12-21 08:58,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
 2026-12-21 08:58,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
 2026-12-21 08:58,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-23 08:51,status,@erikaidas now SUSPENDED on lookup 2026-12-23 (was active 21 Dec),https://x.com/erikaidas
+2026-12-23 08:51,status,@0xBlockwire not found on lookup; same account (created 2020-10-01) now @BlockwireCo; ring bios updated to @BlockwireCo - RENAME,https://x.com/BlockwireCo
+2026-12-23 08:51,warning,"New public victim warnings 22 Dec: @EmmettShort (almost scammed via Blockwire Podcast), @pandelic (punk4713 DM), @TidallyD (sachi_morikawa). Known accounts",https://x.com/EmmettShort/status/2135460519310246174
+2026-12-23 08:51,activity,"@stillearlypod single lure reply 22 Dec 07:25Z (""podcast recording today, can you dm me"") to @MikeOnGrid/@realDonaldTrump etc.",https://x.com/stillearlypod/status/2135275522754056399
+2026-12-23 08:51,profile,@SeoSamantha followers: 2200 → 2198,https://x.com/SeoSamantha
+2026-12-23 08:51,profile,"@KylieUncovered bio: Correspondent covering AI, Tech & Financial markets.ex- @Techcrunch and @opinion currently Previously @techcrunch & @google → Correspondent cover",https://x.com/KylieUncovered
+2026-12-23 08:51,profile,@KylieUncovered followers: 1356 → 1357,https://x.com/KylieUncovered
+2026-12-23 08:51,profile,@nam_isay following: 2762 → 2761,https://x.com/nam_isay
+2026-12-23 08:51,profile,@DobosDorina4 followers: 1073 → 1074,https://x.com/DobosDorina4
+2026-12-23 08:51,profile,@filipe_eh bio: 🏆 Award-winning @opinion Journalist 🤖 AI • Startups • Emerging Technology 📝 Telling the stories behind the ideas shaping the future Prev: @openai,https://x.com/filipe_eh
+2026-12-23 08:51,profile,@filipe_eh followers: 1717 → 1718,https://x.com/filipe_eh
+2026-12-23 08:51,profile,@filipe_eh following: 1015 → 1016,https://x.com/filipe_eh
+2026-12-23 08:51,profile,@erikaidas status: active → suspended,https://x.com/erikaidas
+2026-12-23 08:51,profile,"@0xBlockwire status: active → renamed to @BlockwireCo (lookup 2026-12-23: @0xBlockwire not found; @BlockwireCo same creation date 2020-10-01, ~111k followers; ring",https://x.com/0xBlockwire
+2026-12-23 08:51,profile,"@kenzi_morikawa bio: Founder @0xBlockwire. Deeply bullish on $HYPE and the builders shaping the future of onchain markets, crypto & AI. Backing founders who ship. → F",https://x.com/kenzi_morikawa
+2026-12-23 08:51,profile,@kenzi_morikawa followers: 20428 → 20416,https://x.com/kenzi_morikawa
+2026-12-23 08:51,profile,@kenzi_morikawa following: 408 → 22,https://x.com/kenzi_morikawa
+2026-12-23 08:51,profile,@kenzi_morikawa tweets: 62681 → 62680,https://x.com/kenzi_morikawa
+2026-12-23 08:51,profile,"@punk4713 bio: Lead Producer @0xBlockwire. Punks, Quirkies, Fidenzas, Squiggles, WOY. $BTC & $ETH maxi. Tennis, drums, poker. UT grad. Girl dad. → Lead Producer",https://x.com/punk4713
+2026-12-23 08:51,profile,@punk4713 followers: 27077 → 27067,https://x.com/punk4713
+2026-12-23 08:51,profile,@punk4713 following: 406 → 30,https://x.com/punk4713
+2026-12-23 08:51,profile,@punk4713 tweets: 22542 → 22541,https://x.com/punk4713
+2026-12-23 08:51,profile,"@kian_hl bio: head of content @0xblockwire, prev. @satsterminal, @coredao_org. building crypto media and spending too much time on hyperliquid. → head of conte",https://x.com/kian_hl
+2026-12-23 08:51,profile,@kian_hl followers: 21242 → 21240,https://x.com/kian_hl
+2026-12-23 08:51,profile,@kian_hl following: 400 → 16,https://x.com/kian_hl
+2026-12-23 08:51,profile,@kian_hl tweets: 4002 → 4001,https://x.com/kian_hl
+2026-12-23 08:51,profile,"@Punk7276 bio: Head of Research @0xBlockwire, crypto-native since 2019. Collector behind AB101, the first full set of Art Blocks’ original 101 projects 🟪 → Head",https://x.com/Punk7276
+2026-12-23 08:51,profile,@Punk7276 followers: 29669 → 29663,https://x.com/Punk7276
+2026-12-23 08:51,profile,@Punk7276 following: 404 → 26,https://x.com/Punk7276
+2026-12-23 08:51,profile,@Punk7276 tweets: 33250 → 33249,https://x.com/Punk7276
+2026-12-23 08:51,profile,"@punk9987 bio: Managing Partner @0xBlockwire, prev. @Balancer. Punks & generative art collector, $ETH hodler. PFP: CryptoPunk #9987. Banner: Fidenza, Ringers & ",https://x.com/punk9987
+2026-12-23 08:51,profile,@punk9987 followers: 22778 → 22782,https://x.com/punk9987
+2026-12-23 08:51,profile,@punk9987 following: 404 → 17,https://x.com/punk9987
+2026-12-23 08:51,profile,"@riku_takamura bio: Partnerships Lead @0xBlockwire, formerly @AkashNet Exploring the intersection of macro, Web3, and the Exponential Age. → Partnerships Lead @Block",https://x.com/riku_takamura
+2026-12-23 08:51,profile,@riku_takamura followers: 28809 → 28801,https://x.com/riku_takamura
+2026-12-23 08:51,profile,@riku_takamura following: 399 → 21,https://x.com/riku_takamura
+2026-12-23 08:51,profile,@riku_takamura tweets: 660426 → 660424,https://x.com/riku_takamura
+2026-12-23 08:51,profile,"@diksha_nanduri bio: head of communications & podcast host @0xblockwire / cuny alum, djnf network → head of communications & podcast host @BlockwireCo / cuny alum, dj",https://x.com/diksha_nanduri
+2026-12-23 08:51,profile,@diksha_nanduri followers: 27188 → 27179,https://x.com/diksha_nanduri
+2026-12-23 08:51,profile,@diksha_nanduri following: 408 → 21,https://x.com/diksha_nanduri
+2026-12-23 08:51,profile,"@sachi_morikawa bio: Growth Lead in @0xBlockwire, Formerly @0xPolygon. Crypto swing trader. Appreciator of NFT shitposts. Hypurr #369. → Growth Lead in @BlockwireCo, ",https://x.com/sachi_morikawa
+2026-12-23 08:51,profile,@sachi_morikawa followers: 71978 → 71970,https://x.com/sachi_morikawa
+2026-12-23 08:51,profile,@sachi_morikawa following: 412 → 29,https://x.com/sachi_morikawa
+2026-12-23 08:51,profile,@stillearlypod bio: 🎙Lets talk → 🎙Lets talk  Affiliates: @tripleboccaccio @IOHKMedia  @Crypt0_Andrew  @pt1mfv_ @0xlingchain @Chinchillah_    DMs only come from the n,https://x.com/stillearlypod
+2026-12-23 08:51,profile,@stillearlypod followers: 44913 → 45035,https://x.com/stillearlypod
+2026-12-23 08:51,profile,@stillearlypod following: 4680 → 5316,https://x.com/stillearlypod
+2026-12-23 08:51,profile,@stillearlypod tweets: 1450 → 1451,https://x.com/stillearlypod
+2026-12-23 08:51,profile,"@tripleboccaccio bio: Crypto trader & digital asset investor ✦ Markets, onchain research & asymmetric bets Co-founder @Stillearlypod podcast🎙 → Crypto trader & digital",https://x.com/tripleboccaccio
+2026-12-23 08:51,profile,@tripleboccaccio followers: 19977 → 20146,https://x.com/tripleboccaccio
+2026-12-23 08:51,profile,@tripleboccaccio following: 5852 → 6641,https://x.com/tripleboccaccio
+2026-12-23 08:51,profile,@IOHKMedia bio: Punk #0360 | Producer @Stillearlypod | Taste is the new skill | Isaiah 41:10 prev. @Cardano → Punk #0360 | Producer @Stillearlypod | Taste is the,https://x.com/IOHKMedia
+2026-12-23 08:51,profile,@IOHKMedia followers: 31828 → 31817,https://x.com/IOHKMedia
+2026-12-23 08:51,profile,@IOHKMedia following: 2275 → 2189,https://x.com/IOHKMedia
+2026-12-23 08:51,profile,@IOHKMedia tweets: 1389 → 1391,https://x.com/IOHKMedia
+2026-12-23 08:51,profile,@Crypt0_Andrew bio: 17 year Digital Marketing exp. // Growth Consulting // New Startup in AI x Manufacturing $ADM Co-host @Stillearlypod dev. → 17 year Digital Marke,https://x.com/Crypt0_Andrew
+2026-12-23 08:51,profile,@Crypt0_Andrew followers: 3669 → 3729,https://x.com/Crypt0_Andrew
+2026-12-23 08:51,profile,@Crypt0_Andrew following: 5232 → 5363,https://x.com/Crypt0_Andrew
+2026-12-23 08:54,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-12-23 08:54,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-12-23 08:54,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-12-23 08:54,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-12-23 08:54,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-12-23 08:54,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-12-23 08:54,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
