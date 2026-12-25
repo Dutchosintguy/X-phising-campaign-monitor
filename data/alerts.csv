@@ -2415,3 +2415,79 @@ time,type,details,link
 2026-12-23 08:54,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
 2026-12-23 08:54,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
 2026-12-23 08:54,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-25 08:53,status,"Blockwire RENAME #2: @0xBlockwire -> @BlockwireCo (23 Dec) -> @BlockstateHQ (25 Dec). Same user ID 1311556099267596290, created 2020-10-01, 111041 followers. Both old handles return Not Found. All 9 ring bios now say @BlockstateHQ; following dropped in lockstep (~413 -> 329-342). Watchlist @punk4995 bio now says 'Producer at @BlockstateHQ'.",https://x.com/BlockstateHQ
+2026-12-25 08:53,new_operator,"@0xlingchain (Ling Chang, StillEarly Podcast cluster) promoted from watchlist after @saka_sol DM screenshot (24 Dec): podcast invite, 45k blue-check follow verification, AI avatar offer, redacted Calendly -> fake riverside/huddle01 malware lure.",https://x.com/saka_sol/status/2136047573500653814
+2026-12-25 08:53,new_operator,"@holandiaa (Diana Holan, bio claims @AnthropicAI, created 2012-01-29, blue, 2311f/3473fg, following +58 in ~8h, 'congrats!' founder replies) named via @DoctorYev screenshot (24 Dec) as fake Anthropic employee sending phishing Calendly. Reported-by-third-party; NOT verified by us.",https://x.com/DoctorYev/status/2135895659589075276
+2026-12-25 08:53,warning,"NEW victim warning @katibmoe (24 Dec 11:47Z): fake Anthropic employee DM -> real calendly.com -> lookalike domain -> X real 'Authorize app' screen (posting perms). Approved twice, revoked both. Handle/domain/app undisclosed.",https://x.com/katibmoe/status/2136066222231883976
+2026-12-25 08:53,warning,NEW victim warning @saka_sol (24 Dec 10:33Z): baited @0xlingchain (@stillearlypod fake podcast lure); reply @lalalandnfts also blocked them. Fake studio platforms mentioned: riverside or huddle01.,https://x.com/saka_sol/status/2136047573500653814
+2026-12-25 08:53,warning,NEW scam roundup @BullDuck (23 Dec 07:51Z): cites @pandelic warning on @punk4713/@0xBlockwire podcast lure -> calendly[.]com/kenzimorikawa; notes real @BlockWireMedia uninvolved.,https://x.com/BullDuck/status/2135644339816509468
+2026-12-25 08:53,warning,ADJACENT warning @pmarca (23 Dec 23:31Z): ClickFix malware impersonating a16z partners via victims' own Cal.com/Calendly/Google Calendar + DocSend -> Terminal command stealer (separate flow from X OAuth campaign).,https://x.com/pmarca/status/2135880973057396906
+2026-12-25 08:53,infra,NEW Calendly URL reported (Blockwire/BlockstateHQ cluster): https://calendly.com/kenzimorikawa (via @BullDuck 23 Dec roundup citing @pandelic). Added to calendly_links.csv for passive GET.,https://calendly.com/kenzimorikawa
+2026-12-25 08:53,profile,"@RouterHubSI (unverified promo account from @RyanFedasiuk 20 Dec report): followers 1426 -> 1665 (0 following, 75 tweets).",https://x.com/RouterHubSI
+2026-12-25 08:53,profile,"@EddieJohn415 (low-score watchlist): followers 4 -> 6 (117 following, 1 tweet).",https://x.com/EddieJohn415
+2026-12-25 08:53,profile,"@KylieUncovered bio: Correspondent covering AI, Tech & Financial markets.ex- @Techcrunch and @opinion currently  Previously @techcrunch & @google → Correspondent cove",https://x.com/KylieUncovered
+2026-12-25 08:53,profile,@KylieUncovered followers: 1357 → 1355,https://x.com/KylieUncovered
+2026-12-25 08:53,profile,@KylieUncovered following: 1227 → 1226,https://x.com/KylieUncovered
+2026-12-25 08:53,profile,@nam_isay followers: 1687 → 1686,https://x.com/nam_isay
+2026-12-25 08:53,profile,@DobosDorina4 followers: 1074 → 1073,https://x.com/DobosDorina4
+2026-12-25 08:53,profile,@filipe_eh bio: 🏆 Award-winning @opinion Journalist 🤖 AI • Startups • Emerging Technology 📝 Telling the stories behind the ideas shaping the future  Prev: @opena,https://x.com/filipe_eh
+2026-12-25 08:53,profile,@filipe_eh followers: 1718 → 1717,https://x.com/filipe_eh
+2026-12-25 08:53,profile,@0xBlockwire display_name: 0xBlockwire → Blockstate,https://x.com/0xBlockwire
+2026-12-25 08:53,profile,"@0xBlockwire bio: Accelerating Web3 builders, products, and networks. Podcasting the conviction, craft, and scale behind them. → Welcome to Blockstate: We dive int",https://x.com/0xBlockwire
+2026-12-25 08:53,profile,@0xBlockwire followers: 111045 → 111041,https://x.com/0xBlockwire
+2026-12-25 08:53,profile,@0xBlockwire following: 436 → 95,https://x.com/0xBlockwire
+2026-12-25 08:53,profile,@0xBlockwire tweets: 466772 → 466742,https://x.com/0xBlockwire
+2026-12-25 08:53,profile,"@0xBlockwire status: renamed to @BlockwireCo (lookup 2026-12-23: @0xBlockwire not found; @BlockwireCo same creation date 2020-10-01, ~111k followers; ring bios now",https://x.com/0xBlockwire
+2026-12-25 08:53,profile,"@kenzi_morikawa bio: Founder @BlockwireCo. Deeply bullish on $HYPE and the builders shaping the future of onchain markets, crypto & AI. Backing founders who ship. → F",https://x.com/kenzi_morikawa
+2026-12-25 08:53,profile,@kenzi_morikawa followers: 20416 → 20429,https://x.com/kenzi_morikawa
+2026-12-25 08:53,profile,@kenzi_morikawa following: 22 → 332,https://x.com/kenzi_morikawa
+2026-12-25 08:53,profile,@kenzi_morikawa tweets: 62680 → 62658,https://x.com/kenzi_morikawa
+2026-12-25 08:53,profile,"@punk4713 bio: Lead Producer @BlockwireCo.  Punks, Quirkies, Fidenzas, Squiggles, WOY. $BTC & $ETH maxi.   Tennis, drums, poker. UT grad. Girl dad. → Lead Produ",https://x.com/punk4713
+2026-12-25 08:53,profile,@punk4713 followers: 27067 → 27083,https://x.com/punk4713
+2026-12-25 08:53,profile,@punk4713 following: 30 → 342,https://x.com/punk4713
+2026-12-25 08:53,profile,@punk4713 tweets: 22541 → 22522,https://x.com/punk4713
+2026-12-25 08:53,profile,"@kian_hl bio: head of content @BlockwireCo, prev. @satsterminal, @coredao_org. building crypto media and spending too much time on hyperliquid. → head of conte",https://x.com/kian_hl
+2026-12-25 08:53,profile,@kian_hl followers: 21240 → 21254,https://x.com/kian_hl
+2026-12-25 08:53,profile,@kian_hl following: 16 → 329,https://x.com/kian_hl
+2026-12-25 08:53,profile,@kian_hl tweets: 4001 → 3981,https://x.com/kian_hl
+2026-12-25 08:53,profile,"@Punk7276 bio: Head of Research @BlockwireCo, crypto-native since 2019.  Collector behind AB101, the first full set of Art Blocks’ original 101 projects 🟪 → Hea",https://x.com/Punk7276
+2026-12-25 08:53,profile,@Punk7276 followers: 29663 → 29688,https://x.com/Punk7276
+2026-12-25 08:53,profile,@Punk7276 following: 26 → 339,https://x.com/Punk7276
+2026-12-25 08:53,profile,@Punk7276 tweets: 33249 → 33238,https://x.com/Punk7276
+2026-12-25 08:53,profile,"@punk9987 bio: Managing Partner @BlockwireCo, prev. @Balancer. Punks & generative art collector, $ETH hodler.  PFP: CryptoPunk #9987. Banner: Fidenza, Ringers &",https://x.com/punk9987
+2026-12-25 08:53,profile,@punk9987 followers: 22782 → 22816,https://x.com/punk9987
+2026-12-25 08:53,profile,@punk9987 following: 17 → 335,https://x.com/punk9987
+2026-12-25 08:53,profile,@punk9987 tweets: 3145 → 3127,https://x.com/punk9987
+2026-12-25 08:53,profile,"@riku_takamura bio: Partnerships Lead @BlockwireCo, formerly @AkashNet Exploring the intersection of macro, Web3, and the Exponential Age. → Partnerships Lead @Block",https://x.com/riku_takamura
+2026-12-25 08:53,profile,@riku_takamura followers: 28801 → 28820,https://x.com/riku_takamura
+2026-12-25 08:53,profile,@riku_takamura following: 21 → 334,https://x.com/riku_takamura
+2026-12-25 08:53,profile,@riku_takamura tweets: 660424 → 660408,https://x.com/riku_takamura
+2026-12-25 08:53,profile,"@diksha_nanduri bio: head of communications & podcast host @BlockwireCo / cuny alum, djnf network → head of communications & podcast host @BlockstateHQ / cuny alum, d",https://x.com/diksha_nanduri
+2026-12-25 08:53,profile,@diksha_nanduri followers: 27179 → 27188,https://x.com/diksha_nanduri
+2026-12-25 08:53,profile,@diksha_nanduri following: 21 → 334,https://x.com/diksha_nanduri
+2026-12-25 08:53,profile,@diksha_nanduri tweets: 9178 → 9158,https://x.com/diksha_nanduri
+2026-12-25 08:53,profile,"@sachi_morikawa bio: Growth Lead in @BlockwireCo, Formerly @0xPolygon.  Crypto swing trader.  Appreciator of NFT shitposts. Hypurr #369. → Growth Lead in @BlockstateH",https://x.com/sachi_morikawa
+2026-12-25 08:53,profile,@sachi_morikawa followers: 71970 → 71985,https://x.com/sachi_morikawa
+2026-12-25 08:53,profile,@sachi_morikawa following: 29 → 341,https://x.com/sachi_morikawa
+2026-12-25 08:53,profile,@sachi_morikawa tweets: 2601 → 2587,https://x.com/sachi_morikawa
+2026-12-25 08:53,profile,@stillearlypod bio: 🎙Lets talk  Affiliates: @tripleboccaccio @IOHKMedia  @Crypt0_Andrew  @pt1mfv_ @0xlingchain @Chinchillah_    DMs only come from the names listed a,https://x.com/stillearlypod
+2026-12-25 08:53,profile,@stillearlypod followers: 45035 → 45111,https://x.com/stillearlypod
+2026-12-25 08:53,profile,@stillearlypod following: 5316 → 5383,https://x.com/stillearlypod
+2026-12-25 08:53,profile,@stillearlypod tweets: 1451 → 1456,https://x.com/stillearlypod
+2026-12-25 08:53,profile,"@tripleboccaccio bio: Crypto trader & digital asset investor ✦ Markets, onchain research & asymmetric bets  Co-founder @Stillearlypod podcast🎙 → Crypto trader & digita",https://x.com/tripleboccaccio
+2026-12-25 08:53,profile,@tripleboccaccio followers: 20146 → 20287,https://x.com/tripleboccaccio
+2026-12-25 08:53,profile,@tripleboccaccio following: 6641 → 6966,https://x.com/tripleboccaccio
+2026-12-25 08:53,profile,@tripleboccaccio tweets: 5302 → 5307,https://x.com/tripleboccaccio
+2026-12-25 08:53,profile,@IOHKMedia bio: Punk #0360 | Producer @Stillearlypod | Taste is the new skill | Isaiah 41:10   prev. @Cardano → Punk #0360 | Producer @Stillearlypod | Taste is t,https://x.com/IOHKMedia
+2026-12-25 08:53,profile,@IOHKMedia followers: 31817 → 31803,https://x.com/IOHKMedia
+2026-12-25 08:53,profile,@IOHKMedia following: 2189 → 2184,https://x.com/IOHKMedia
+2026-12-25 08:53,profile,@Crypt0_Andrew bio: 17 year Digital Marketing exp. // Growth Consulting // New Startup in AI x Manufacturing $ADM   Co-host @Stillearlypod   dev. → 17 year Digital M,https://x.com/Crypt0_Andrew
+2026-12-25 08:53,profile,@Crypt0_Andrew followers: 3729 → 3767,https://x.com/Crypt0_Andrew
+2026-12-25 08:53,profile,@Crypt0_Andrew following: 5363 → 5799,https://x.com/Crypt0_Andrew
+2026-12-25 08:54,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-25 08:54,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-12-25 08:54,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-12-25 08:54,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-12-25 08:54,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-12-25 08:54,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-12-25 08:54,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
