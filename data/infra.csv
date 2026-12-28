@@ -234,3 +234,11 @@ cert,*.anthropicpartners.net,anthropicpartners.net,2026-12-15,issuer=Let's Encry
 cert,anthropicpartners.net,anthropicpartners.net,2026-12-15,issuer=Let's Encrypt id=19038857201,certspotter,2026-12-16 08:58
 ct_stream,preview-feat-popup-buttons-marke-6c4beea5.calendlycms.com,calendlycms.com,2026-12-17,CertPatrol live CT match,certpatrol,2026-12-17 07:28
 dns,0xblockwire.xyz,0xblockwire.xyz,2026-12-21,A=NXDOMAIN/none NS=-,dns.google DoH,2026-12-21 08:54
+dns,riverside.id,riverside.id,2026-12-28,A=104.21.55.214 172.67.173.109 NS=daphne.ns.cloudflare.com. dexter.ns.cloudflare.com.,dns.google DoH,2026-12-28 08:55
+cert,*.riverside.stream,riverside.stream,2026-12-26,issuer=Google Trust Services id=19259639127,certspotter,2026-12-28 08:55
+cert,riverside.stream,riverside.stream,2026-12-26,issuer=Google Trust Services id=19259639127,certspotter,2026-12-28 08:55
+dns,riverside.stream,riverside.stream,2026-12-28,A=104.21.15.155 172.67.163.23 NS=damien.ns.cloudflare.com. roxy.ns.cloudflare.com.,dns.google DoH,2026-12-28 08:55
+dns,eu10hub.com,eu10hub.com,2026-12-28,A=104.21.61.200 172.67.214.70 NS=nolan.ns.cloudflare.com. rachel.ns.cloudflare.com.,dns.google DoH,2026-12-28 08:55
+cert,www.eu07connect.com,eu07connect.com,2026-12-20,issuer=Let's Encrypt id=19139950232,certspotter,2026-12-28 08:55
+cert,eu07connect.com,eu07connect.com,2026-12-20,issuer=Let's Encrypt id=19142784628,certspotter,2026-12-28 08:55
+dns,eu07connect.com,eu07connect.com,2026-12-28,A=104.219.250.37 203.161.32.252 NS=ns1.lander.d.parity.domains. ns2.lander.d.parity.domains.,dns.google DoH,2026-12-28 08:55

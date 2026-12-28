@@ -72,3 +72,13 @@ Identical public form options to the old lure. Downstream OAuth app/callback not
 - @ViewsroomJona ("Jonathan Guilford", blue, joined August 2026, 8.6k followers) — DMing account confirmed by victim @EleanorTerrett screenshot 2026-11-18. Successor to suspended @jonathonGuil. Same Reuters Viewsroom podcast + Microsoft Teams MO (not the Calendly article flow). Already suspended as of 2026-11-18 lookup. Official Breakingviews editor is @JMAGuilford (NOT an operator). https://x.com/EleanorTerrett/status/2122874417667563698
 - @viewsroomshow (created 2018-05-09, 41.8k followers, no blue check) — named as a fake page by @EleanorTerrett; listed as "official X" on the phishing site below. No public lure replies observed by us yet. reported-by-third-party.
 - viewsroom[.]org — registered 2026-10-11 (NameCheap), Cloudflare A 172.67.142.230 / 104.21.39.34, NS kira/yisroel.ns.cloudflare[.]com. Site titles itself "Viewsroom | The Reuters Breakingviews podcast", lists @viewsroomshow as official X, and pitches 30–45 minute Microsoft Teams guest interviews with a 50% revenue share. Official podcast pages: reuters.com/podcasts/viewsroom/
+
+## 2026-12-28 fake Riverside podcast stealer IOCs (solphoenix.dev 19 Dec 2026, linked by @KeepsItCrypt0 27 Dec)
+Static analysis by third party (NOT executed by us); passive DoH verified live 2026-12-28:
+- riverside[.]id — fake studio page; A 104.21.55.214, 172.67.173.109 (Cloudflare)
+- riverside[.]stream — next-stage address / loader server; A 104.21.15.155, 172.67.163.23 (Cloudflare)
+- eu10hub[.]com / microsoft[.]eu10hub[.]com — password-protected archives; A 104.21.61.200, 172.67.214.70 (Cloudflare)
+- eu07connect[.]com — fake Ledger Wallet download; A 104.219.250.37, 203.161.32.252
+- SHA-256 (reported-by-third-party): RiversideInstaller.application `7aafc61c805262b0829fc9c67fb0f23acff708da6a43b13ee5adb6f8bf78af5f`, RiversideInstaller.dll `fffa1162a2f58150538ab60d37392d60857034c8f49a10097b61f062f1ba3676`, RiversideInstaller.exe `94893764bddb97fd98d89e458aebc9ecfe0e4bb97e81e94bf09729bfdc591efb`, updater.exe `346975e207a3d4e03f627f72e6aafb151b1343c8e3cee26e6caf894a48f16bfd`, app.exe `6186b10b8c2d0cbf92fbb18f5014d9d02b37cd648358199ed4b190659de43e92`
+- Handle history (Ethos slash #481, screenshot via @KeepsItCrypt0): @stillearlypod recycled from @dikshaarden (Jul 2026) -> @AlmaAhlstrom (Oct 2026) -> @stillearlypod. Real show at stillearly.fm (HTTP 200) warns: "WE DON'T INVITE GUESTS ON. BEWARE SCAMMERS."
+- @GenzioCo: SUSPENDED (confirmed via X API 2026-12-28); @Crypt0_Andrew still pitched it alongside @Stillearlypod in 26 Dec DM screenshot (@Cliff3Verse).

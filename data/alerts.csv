@@ -2491,3 +2491,69 @@ time,type,details,link
 2026-12-25 08:54,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
 2026-12-25 08:54,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
 2026-12-25 08:54,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
+2026-12-28 08:55,status,@SeoSamantha lost blue check (verified_type: blue -> none),https://x.com/SeoSamantha
+2026-12-28 08:55,warning,"@worldofarmon (28 Dec): 3rd independent report on @holandiaa (compromised real 2012 Anthropic employee account, fake Calendly DM; emailed Anthropic security)",https://x.com/worldofarmon/status/2137360031377227796
+2026-12-28 08:55,warning,@unifiedenergy11 (26 Dec): 2nd independent report on @holandiaa with profile + DM screenshot ('here is my team's calendly'),https://x.com/unifiedenergy11/status/2136953396230025237
+2026-12-28 08:55,warning,@JoshuaSWarren (26 Dec): Bloomberg interview Calendly/Zoom malware DM report (reply to @unifiedenergy11),https://x.com/JoshuaSWarren/status/2136953987790410036
+2026-12-28 08:55,warning,@KeepsItCrypt0 (27 Dec): PulseChain warning on @0xlingchain/@Crypt0_Andrew/@stillearlypod; links solphoenix.dev (19 Dec fake Riverside ClickOnce stealer analysis) & Ethos slash #481 (@dikshaarden->@AlmaAhlstrom->@stillearlypod),https://x.com/KeepsItCrypt0/status/2137229511447953770
+2026-12-28 08:55,warning,@merheb/@Elphie_L/@Cliff3Verse/@Find_scammers (26 Dec): @stillearlypod/@tripleboccaccio/@Crypt0_Andrew fake podcast warnings; @Cliff3Verse DM shows @Crypt0_Andrew still pitching suspended @GenzioCo + referral pivot,https://x.com/Cliff3Verse/status/2136832876960256116
+2026-12-28 08:55,infra,"NEW third-party IOCs (solphoenix.dev 19 Dec, DoH live 28 Dec): riverside.id (104.21.55.214/172.67.173.109), riverside.stream (104.21.15.155/172.67.163.23), eu10hub.com & microsoft.eu10hub.com (104.21.61.200/172.67.214.70), eu07connect.com (104.219.250.37/203.161.32.252)",https://www.solphoenix.dev/articles/fake-riverside-invite/
+2026-12-28 08:55,profile,Watchlist @punk4995 (bio Producer @BlockstateHQ) following dropped 436 -> 328 (matching BlockstateHQ ring band); ring following churned in lockstep (+40-50),https://x.com/punk4995
+2026-12-28 08:54,profile,@SeoSamantha followers: 2198 → 2197,https://x.com/SeoSamantha
+2026-12-28 08:54,profile,@SeoSamantha following: 2794 → 2793,https://x.com/SeoSamantha
+2026-12-28 08:54,profile,@nam_isay followers: 1686 → 1685,https://x.com/nam_isay
+2026-12-28 08:54,profile,@nam_isay following: 2761 → 2760,https://x.com/nam_isay
+2026-12-28 08:54,profile,@filipe_eh following: 1016 → 1015,https://x.com/filipe_eh
+2026-12-28 08:54,profile,@0xBlockwire followers: 111041 → 111008,https://x.com/0xBlockwire
+2026-12-28 08:54,profile,@0xBlockwire tweets: 466742 → 466743,https://x.com/0xBlockwire
+2026-12-28 08:54,profile,@kenzi_morikawa followers: 20429 → 20430,https://x.com/kenzi_morikawa
+2026-12-28 08:54,profile,@kenzi_morikawa following: 332 → 372,https://x.com/kenzi_morikawa
+2026-12-28 08:54,profile,@kenzi_morikawa tweets: 62658 → 62654,https://x.com/kenzi_morikawa
+2026-12-28 08:54,profile,@punk4713 followers: 27083 → 27087,https://x.com/punk4713
+2026-12-28 08:54,profile,@punk4713 following: 342 → 339,https://x.com/punk4713
+2026-12-28 08:54,profile,@punk4713 tweets: 22522 → 22521,https://x.com/punk4713
+2026-12-28 08:54,profile,@kian_hl followers: 21254 → 21259,https://x.com/kian_hl
+2026-12-28 08:54,profile,@kian_hl following: 329 → 372,https://x.com/kian_hl
+2026-12-28 08:54,profile,@Punk7276 followers: 29688 → 29700,https://x.com/Punk7276
+2026-12-28 08:54,profile,@Punk7276 following: 339 → 345,https://x.com/Punk7276
+2026-12-28 08:54,profile,@Punk7276 tweets: 33238 → 33237,https://x.com/Punk7276
+2026-12-28 08:54,profile,@punk9987 followers: 22816 → 22838,https://x.com/punk9987
+2026-12-28 08:54,profile,@punk9987 following: 335 → 385,https://x.com/punk9987
+2026-12-28 08:54,profile,@punk9987 tweets: 3127 → 3123,https://x.com/punk9987
+2026-12-28 08:54,profile,@riku_takamura followers: 28820 → 28831,https://x.com/riku_takamura
+2026-12-28 08:54,profile,@riku_takamura following: 334 → 330,https://x.com/riku_takamura
+2026-12-28 08:54,profile,@riku_takamura tweets: 660408 → 660407,https://x.com/riku_takamura
+2026-12-28 08:54,profile,@diksha_nanduri followers: 27188 → 27193,https://x.com/diksha_nanduri
+2026-12-28 08:54,profile,@diksha_nanduri following: 334 → 378,https://x.com/diksha_nanduri
+2026-12-28 08:54,profile,@sachi_morikawa followers: 71985 → 71991,https://x.com/sachi_morikawa
+2026-12-28 08:54,profile,@sachi_morikawa following: 341 → 335,https://x.com/sachi_morikawa
+2026-12-28 08:54,profile,@sachi_morikawa tweets: 2587 → 2582,https://x.com/sachi_morikawa
+2026-12-28 08:54,profile,@stillearlypod followers: 45111 → 45174,https://x.com/stillearlypod
+2026-12-28 08:54,profile,@stillearlypod following: 5383 → 5380,https://x.com/stillearlypod
+2026-12-28 08:54,profile,@stillearlypod tweets: 1456 → 1455,https://x.com/stillearlypod
+2026-12-28 08:54,profile,@tripleboccaccio followers: 20287 → 20291,https://x.com/tripleboccaccio
+2026-12-28 08:54,profile,@tripleboccaccio following: 6966 → 7361,https://x.com/tripleboccaccio
+2026-12-28 08:54,profile,@tripleboccaccio tweets: 5307 → 5308,https://x.com/tripleboccaccio
+2026-12-28 08:54,profile,@IOHKMedia followers: 31803 → 31757,https://x.com/IOHKMedia
+2026-12-28 08:54,profile,@IOHKMedia following: 2184 → 2175,https://x.com/IOHKMedia
+2026-12-28 08:54,profile,@Crypt0_Andrew followers: 3767 → 3746,https://x.com/Crypt0_Andrew
+2026-12-28 08:54,profile,@Crypt0_Andrew following: 5799 → 5792,https://x.com/Crypt0_Andrew
+2026-12-28 08:54,profile,@0xlingchain followers: 3892 → 3888,https://x.com/0xlingchain
+2026-12-28 08:54,profile,@0xlingchain following: 5795 → 6167,https://x.com/0xlingchain
+2026-12-28 08:54,profile,@holandiaa followers: 2311 → 2352,https://x.com/holandiaa
+2026-12-28 08:54,profile,@holandiaa following: 3473 → 3522,https://x.com/holandiaa
+2026-12-28 08:55,infra,New dns: riverside.id (A=104.21.55.214 172.67.173.109 NS=daphne.ns.cloudflare.com. dexter.ns.cloudflare),https://crt.sh/?q=riverside.id
+2026-12-28 08:55,infra,New cert: *.riverside.stream (issuer=Google Trust Services id=19259639127),https://crt.sh/?q=riverside.stream
+2026-12-28 08:55,infra,New cert: riverside.stream (issuer=Google Trust Services id=19259639127),https://crt.sh/?q=riverside.stream
+2026-12-28 08:55,infra,New dns: riverside.stream (A=104.21.15.155 172.67.163.23 NS=damien.ns.cloudflare.com. roxy.ns.cloudflare.co),https://crt.sh/?q=riverside.stream
+2026-12-28 08:55,infra,New dns: eu10hub.com (A=104.21.61.200 172.67.214.70 NS=nolan.ns.cloudflare.com. rachel.ns.cloudflare.c),https://crt.sh/?q=eu10hub.com
+2026-12-28 08:55,infra,New cert: www.eu07connect.com (issuer=Let's Encrypt id=19139950232),https://crt.sh/?q=eu07connect.com
+2026-12-28 08:55,infra,New cert: eu07connect.com (issuer=Let's Encrypt id=19142784628),https://crt.sh/?q=eu07connect.com
+2026-12-28 08:55,infra,New dns: eu07connect.com (A=104.219.250.37 203.161.32.252 NS=ns1.lander.d.parity.domains. ns2.lander.d.par),https://crt.sh/?q=eu07connect.com
+2026-12-28 09:03,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2026-12-28 09:03,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2026-12-28 09:03,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2026-12-28 09:03,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2026-12-28 09:03,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2026-12-28 09:03,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2026-12-28 09:03,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login
