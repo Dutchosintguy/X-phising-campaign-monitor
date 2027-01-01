@@ -2612,3 +2612,60 @@ time,type,details,link
 2026-12-30 09:03,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
 2026-12-30 09:03,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
 2026-12-30 09:03,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2027-01-01 09:05,activity,"@stillearlypod 2 reply lures 31 Dec 12:08 and 14:37 CET (""dm me pls"" / ""dm me"") -> @webxiv @klipmesh @EIPsInsight; small batch from known operator, logged only",https://x.com/stillearlypod/status/2138630698130891259
+2027-01-01 09:05,warning,"NEW victim warning @maximegermain 31 Dec 12:43 CET: DM from @holandiaa then Calendly redirect via calendly[.]com/url?q= to calendly[.]anthropicdevs[.]com; also names @RandyzhaoX (claimed founding FDE at OpenAI) liking and following. Victim, not a suspect.",https://x.com/maximegermain/status/2138602037809963386
+2027-01-01 09:05,new_operator,"NEW account @RandyzhaoX named by victim @maximegermain; bio ""Forward Deployed Engineer @OpenAI (founding team)""; joined 2015-04-10; blue; 4481 followers. reported-by-third-party; NOT verified by us; no public lure observed.",https://x.com/RandyzhaoX
+2027-01-01 09:05,infra,"NEW reported domain anthropicdevs[.]com (calendly.anthropicdevs[.]com) from @maximegermain warning. RDAP registered 2026-11-29, Njalla NS. Apex has no A record; calendly.anthropicdevs.com NXDOMAIN on 2027-01-01 DoH. crt.sh returned no certs.",https://x.com/maximegermain/status/2138602037809963386
+2027-01-01 09:03,profile,@KylieUncovered following: 1226 → 1225,https://x.com/KylieUncovered
+2027-01-01 09:03,profile,@nam_isay followers: 1683 → 1684,https://x.com/nam_isay
+2027-01-01 09:03,profile,@nam_isay following: 2758 → 2759,https://x.com/nam_isay
+2027-01-01 09:03,profile,@DobosDorina4 followers: 1070 → 1069,https://x.com/DobosDorina4
+2027-01-01 09:03,profile,@kenzi_morikawa followers: 20427 → 20431,https://x.com/kenzi_morikawa
+2027-01-01 09:03,profile,@kenzi_morikawa following: 382 → 37,https://x.com/kenzi_morikawa
+2027-01-01 09:03,profile,@kenzi_morikawa tweets: 62657 → 62656,https://x.com/kenzi_morikawa
+2027-01-01 09:03,profile,@punk4713 followers: 27104 → 27108,https://x.com/punk4713
+2027-01-01 09:03,profile,@punk4713 following: 347 → 50,https://x.com/punk4713
+2027-01-01 09:03,profile,@punk4713 tweets: 22523 → 22522,https://x.com/punk4713
+2027-01-01 09:03,profile,@kian_hl followers: 21248 → 21247,https://x.com/kian_hl
+2027-01-01 09:03,profile,@kian_hl following: 362 → 40,https://x.com/kian_hl
+2027-01-01 09:03,profile,@kian_hl tweets: 3986 → 3985,https://x.com/kian_hl
+2027-01-01 09:03,profile,@Punk7276 followers: 29703 → 29700,https://x.com/Punk7276
+2027-01-01 09:03,profile,@Punk7276 following: 361 → 56,https://x.com/Punk7276
+2027-01-01 09:03,profile,@punk9987 followers: 22855 → 22869,https://x.com/punk9987
+2027-01-01 09:03,profile,@punk9987 following: 369 → 50,https://x.com/punk9987
+2027-01-01 09:03,profile,@punk9987 tweets: 3127 → 3125,https://x.com/punk9987
+2027-01-01 09:03,profile,@riku_takamura followers: 28834 → 28837,https://x.com/riku_takamura
+2027-01-01 09:03,profile,@riku_takamura following: 333 → 48,https://x.com/riku_takamura
+2027-01-01 09:03,profile,@riku_takamura tweets: 660406 → 660404,https://x.com/riku_takamura
+2027-01-01 09:03,profile,@diksha_nanduri followers: 27193 → 27184,https://x.com/diksha_nanduri
+2027-01-01 09:03,profile,@diksha_nanduri following: 393 → 45,https://x.com/diksha_nanduri
+2027-01-01 09:03,profile,@diksha_nanduri tweets: 9156 → 9155,https://x.com/diksha_nanduri
+2027-01-01 09:03,profile,@sachi_morikawa following: 336 → 40,https://x.com/sachi_morikawa
+2027-01-01 09:03,profile,@sachi_morikawa tweets: 2585 → 2584,https://x.com/sachi_morikawa
+2027-01-01 09:03,profile,@stillearlypod followers: 45381 → 45674,https://x.com/stillearlypod
+2027-01-01 09:03,profile,@stillearlypod following: 6007 → 6787,https://x.com/stillearlypod
+2027-01-01 09:03,profile,@stillearlypod tweets: 1455 → 1458,https://x.com/stillearlypod
+2027-01-01 09:03,profile,@tripleboccaccio followers: 20398 → 20650,https://x.com/tripleboccaccio
+2027-01-01 09:03,profile,@tripleboccaccio following: 7632 → 8408,https://x.com/tripleboccaccio
+2027-01-01 09:03,profile,@tripleboccaccio tweets: 5307 → 5311,https://x.com/tripleboccaccio
+2027-01-01 09:03,profile,@IOHKMedia followers: 31730 → 31938,https://x.com/IOHKMedia
+2027-01-01 09:03,profile,@IOHKMedia following: 2171 → 2849,https://x.com/IOHKMedia
+2027-01-01 09:03,profile,@IOHKMedia tweets: 1391 → 1393,https://x.com/IOHKMedia
+2027-01-01 09:03,profile,@Crypt0_Andrew followers: 3763 → 3927,https://x.com/Crypt0_Andrew
+2027-01-01 09:03,profile,@Crypt0_Andrew following: 5837 → 6633,https://x.com/Crypt0_Andrew
+2027-01-01 09:03,profile,@Crypt0_Andrew tweets: 17430 → 17432,https://x.com/Crypt0_Andrew
+2027-01-01 09:03,profile,@0xlingchain followers: 3963 → 4092,https://x.com/0xlingchain
+2027-01-01 09:03,profile,@0xlingchain following: 6458 → 7060,https://x.com/0xlingchain
+2027-01-01 09:03,profile,@0xlingchain tweets: 7471 → 7476,https://x.com/0xlingchain
+2027-01-01 09:03,profile,@holandiaa followers: 2380 → 2383,https://x.com/holandiaa
+2027-01-01 09:03,profile,@holandiaa following: 3633 → 3665,https://x.com/holandiaa
+2027-01-01 09:03,infra,New dns: anthropicdevs.com (A=NXDOMAIN/none NS=1-ceci.njalla.do. 2-nest.pipe.ma. 3-pas.njalla.in.),https://crt.sh/?q=anthropicdevs.com
+2027-01-01 09:05,infra,CT watcher: new certificate for biologicalapi.xyz,https://crt.sh/?q=biologicalapi.xyz
+2027-01-01 09:05,infra,CT watcher: new certificate for test.myeventsportal.co.uk,https://crt.sh/?q=test.myeventsportal.co.uk
+2027-01-01 09:06,infra,Twitta page gone/changed on whitelistportal.com: HTTP ERR title=,https://whitelistportal.com/login
+2027-01-01 09:06,infra,Twitta page gone/changed on asteriapanls.com: HTTP ERR title=,https://asteriapanls.com/login
+2027-01-01 09:06,infra,Twitta page gone/changed on 30min-meetings.com: HTTP ERR title=,https://30min-meetings.com/login
+2027-01-01 09:06,infra,Twitta page gone/changed on login-api.com: HTTP ERR title=,https://login-api.com/login
+2027-01-01 09:06,infra,Twitta page gone/changed on hyperball.one: HTTP ERR title=,https://hyperball.one/login
+2027-01-01 09:06,infra,Twitta page gone/changed on invitehandler.com: HTTP ERR title=,https://invitehandler.com/login
+2027-01-01 09:06,infra,Twitta page gone/changed on petrilabs.app: HTTP ERR title=,https://petrilabs.app/login

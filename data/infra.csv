@@ -242,3 +242,6 @@ dns,eu10hub.com,eu10hub.com,2026-12-28,A=104.21.61.200 172.67.214.70 NS=nolan.ns
 cert,www.eu07connect.com,eu07connect.com,2026-12-20,issuer=Let's Encrypt id=19139950232,certspotter,2026-12-28 08:55
 cert,eu07connect.com,eu07connect.com,2026-12-20,issuer=Let's Encrypt id=19142784628,certspotter,2026-12-28 08:55
 dns,eu07connect.com,eu07connect.com,2026-12-28,A=104.219.250.37 203.161.32.252 NS=ns1.lander.d.parity.domains. ns2.lander.d.parity.domains.,dns.google DoH,2026-12-28 08:55
+dns,anthropicdevs.com,anthropicdevs.com,2027-01-01,A=NXDOMAIN/none NS=1-ceci.njalla.do. 2-nest.pipe.ma. 3-pas.njalla.in.,dns.google DoH,2027-01-01 09:03
+ct_stream,biologicalapi.xyz,biologicalapi.xyz,2026-12-30,CertPatrol live CT match,certpatrol,2026-12-30 10:21
+ct_stream,test.myeventsportal.co.uk,co.uk,2026-12-31,CertPatrol live CT match,certpatrol,2026-12-31 04:15

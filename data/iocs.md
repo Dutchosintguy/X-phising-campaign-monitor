@@ -82,3 +82,8 @@ Static analysis by third party (NOT executed by us); passive DoH verified live 2
 - SHA-256 (reported-by-third-party): RiversideInstaller.application `7aafc61c805262b0829fc9c67fb0f23acff708da6a43b13ee5adb6f8bf78af5f`, RiversideInstaller.dll `fffa1162a2f58150538ab60d37392d60857034c8f49a10097b61f062f1ba3676`, RiversideInstaller.exe `94893764bddb97fd98d89e458aebc9ecfe0e4bb97e81e94bf09729bfdc591efb`, updater.exe `346975e207a3d4e03f627f72e6aafb151b1343c8e3cee26e6caf894a48f16bfd`, app.exe `6186b10b8c2d0cbf92fbb18f5014d9d02b37cd648358199ed4b190659de43e92`
 - Handle history (Ethos slash #481, screenshot via @KeepsItCrypt0): @stillearlypod recycled from @dikshaarden (Jul 2026) -> @AlmaAhlstrom (Oct 2026) -> @stillearlypod. Real show at stillearly.fm (HTTP 200) warns: "WE DON'T INVITE GUESTS ON. BEWARE SCAMMERS."
 - @GenzioCo: SUSPENDED (confirmed via X API 2026-12-28); @Crypt0_Andrew still pitched it alongside @Stillearlypod in 26 Dec DM screenshot (@Cliff3Verse).
+
+## 2027-01-01 calendly.anthropicdevs.com (reported by victim @maximegermain, 31 Dec 2026)
+- calendly[.]anthropicdevs[.]com — reported redirect target of a calendly[.]com/url?q= link sent by @holandiaa. reported-by-third-party; NOT visited by us.
+- anthropicdevs[.]com — registered 2026-11-29 (RDAP), last changed 2026-12-05, Njalla NS (1-ceci.njalla.do, 2-nest.pipe.ma, 3-pas.njalla.in). Apex has no A record; calendly.anthropicdevs.com NXDOMAIN (DoH 2027-01-01). crt.sh returned no certificates.
+- @RandyzhaoX ("Randy Zhao", bio claims Forward Deployed Engineer @OpenAI founding team, joined 2015-04-10, blue, 4481 followers) named in the same warning as liking and following the victim. reported-by-third-party; NOT verified by us. @maximegermain is the victim, not a suspect.
